@@ -1,0 +1,1 @@
+import{c,j as a}from"./index-YXBIhzpe.js";function e({onClick:n,className:r=""}){const{t}=c();return a.jsxs("button",{className:`guardian-back-button ${r}`.trim(),type:"button",onClick:n,"aria-label":t("core.back"),children:[a.jsx("span",{className:"guardian-back-button__icon","aria-hidden":"true",children:"←"}),a.jsx("span",{children:t("core.back")})]})}export{e as G};
