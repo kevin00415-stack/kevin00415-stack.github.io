@@ -1,0 +1,1 @@
+import{j as e}from"./index-CBpYYoVy.js";import{G as c}from"./GuardianBackButton-CQHf32_u.js";function n({eyebrow:a,title:r,onBack:s}){return e.jsxs("header",{className:"core-page__header",children:[e.jsx(c,{className:"core-page__back",onClick:s}),e.jsxs("div",{children:[e.jsx("p",{className:"core-page__eyebrow",children:a}),e.jsx("h1",{children:r})]})]})}export{n as G};
